@@ -344,6 +344,24 @@
         ]
       }
     },
+    "competedesk": {
+      "sha": "c2f5b752f9a0c53a9e7ede6640543a680ff7c050",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "competedesk",
+            "description": "stdio"
+          }
+        ],
+        "skills": [
+          {
+            "name": "competedesk-shortlist-audit",
+            "description": "Generate B2B buyer shortlist questions, audit page readiness for Google, AI Overview, ChatGPT and Perplexity, and revie…"
+          }
+        ]
+      }
+    },
     "datadog": {
       "sha": "083b4783095520f562534956578c8826613292a9",
       "version": "0.7.21",
